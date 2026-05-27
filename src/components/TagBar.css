@@ -1,0 +1,35 @@
+.tagbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.tagbar__btn {
+  font-size: 13px;
+  font-family: var(--font-sans);
+  color: var(--text-secondary);
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: transparent;
+  transition: all 0.4s ease;
+  line-height: 1.4;
+}
+
+.tagbar__btn:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.tagbar__btn--active {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.tagbar__btn--active:hover {
+  color: #fff;
+  background: var(--accent);
+}
